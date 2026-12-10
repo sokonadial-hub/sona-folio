@@ -69,11 +69,56 @@
     </div>
   </section>
 
+  <!-- PATH CHOOSER (audience) -->
+  <section class="section" id="paths" style="padding-top:64px;padding-bottom:64px;">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Five ways into the work</h2>
+        <p class="section-note">Pick the one closest to your organization, or scroll — every case study works on its own.</p>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="path-grid">
+        <a class="path-card" href="#work" data-filter="institutional">
+          <p class="eyebrow">Path 01</p>
+          <h3>Foundations &amp; national associations</h3>
+          <p>If your organization is sitting on more research than anyone can act on, I turn it into the handful of decisions your leadership can move on now.</p>
+          <span class="more">See NPBEA &amp; AAMC →</span>
+        </a>
+        <a class="path-card" href="#work" data-filter="health">
+          <p class="eyebrow">Path 02</p>
+          <h3>Health &amp; community systems</h3>
+          <p>I build the kind of plan a county's hospitals actually get held to — because the people it's for helped write it.</p>
+          <span class="more">See Cradle Cincinnati &amp; Chiwara →</span>
+        </a>
+        <a class="path-card" href="#work" data-filter="economic">
+          <p class="eyebrow">Path 03</p>
+          <h3>Economic opportunity &amp; community finance</h3>
+          <p>When your institutions all say yes separately but can't agree on one front door, I design the system that makes them operate as one.</p>
+          <span class="more">See MKE BOSS →</span>
+        </a>
+        <a class="path-card" href="#work" data-filter="arts">
+          <p class="eyebrow">Path 04</p>
+          <h3>Arts &amp; cultural organizations</h3>
+          <p>When the format your work depends on disappears without warning, I design around what the gathering is actually for.</p>
+          <span class="more">See The Rally Cat &amp; ROOTS Week →</span>
+        </a>
+        <a class="path-card" href="#work" data-filter="business">
+          <p class="eyebrow">Path 05</p>
+          <h3>Growing &amp; family businesses</h3>
+          <p>I hold the money, operations, and partners together as one person would, until it's running on a system instead of memory.</p>
+          <span class="more">See FD Grill &amp; Bathily →</span>
+          <span class="scale-note">From a first brick-and-mortar to a national program — I work at your scale, not just institutional scale.</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <!-- WHAT I DO -->
   <section class="section">
     <div class="wrap">
       <div class="section-head">
-        <h2>3 practices I bring together, because most hard problems need all 3.</h2>
+        <h2>4 practices I bring together, because most hard problems need all 4.</h2>
       </div>
     </div>
     <div class="wrap">
@@ -99,6 +144,13 @@
           <p class="ex">The NPBEA Equity Toolkit launched in 6 months. MKE BOSS is live. I built Chiwara's interpreter app in Claude Code with n8n.</p>
           <a class="more" href="work/chiwara-interpreter-app.html">See an example →</a>
         </div>
+        <div class="practice">
+          <p class="eyebrow">04</p>
+          <h3>Program and strategy design</h3>
+          <p>I don't just hand off a strategy — I stay to run it: holding scope, budget, and the launch team, and designing the ecosystem that lets multiple institutions act on one plan.</p>
+          <p class="ex">Program manager through NPBEA's launch with a team of 8. A five-year strategic plan for Cradle Cincinnati. Multi-institution ecosystem design for MKE BOSS.</p>
+          <a class="more" href="work/npbea-equity-toolkit.html">See an example →</a>
+        </div>
       </div>
     </div>
   </section>
@@ -111,83 +163,101 @@
         <p class="section-note">9 engagements, each from first research to a real result. The first six are full case studies; "more work" below covers the rest in brief.</p>
       </div>
 
-      <div class="card-grid">
+      <div class="filter-row" role="group" aria-label="Filter by who this is for">
+        <button class="chip active" data-filter="all" type="button">All work</button>
+        <button class="chip" data-filter="institutional" type="button">Foundations &amp; associations</button>
+        <button class="chip" data-filter="health" type="button">Health &amp; community systems</button>
+        <button class="chip" data-filter="economic" type="button">Economic opportunity</button>
+        <button class="chip" data-filter="arts" type="button">Arts &amp; culture</button>
+        <button class="chip" data-filter="business" type="button">Growing businesses</button>
+      </div>
 
-        <a class="case-card" href="work/cradle-cincinnati.html">
+      <div class="card-grid" id="work-grid">
+
+        <a class="case-card" href="work/cradle-cincinnati.html" data-audience="health">
           <div class="thumb"><div class="ph">Research wall photo — Cradle Cincinnati listening sessions.</div></div>
           <div class="body">
+            <span class="audience-pill">Health &amp; community systems</span>
             <p class="tag">Maternal health · Research, strategy, and service design</p>
             <h3>Cradle Cincinnati and Mama Certified</h3>
             <p>I led the research behind a five-year strategy and Mama Certified, a hospital certification now held by all 4 of the county's birthing hospital systems.</p>
           </div>
         </a>
 
-        <a class="case-card" href="work/npbea-equity-toolkit.html">
+        <a class="case-card" href="work/npbea-equity-toolkit.html" data-audience="institutional">
           <div class="thumb"><div class="ph">Photo — educators at a listening session reviewing the handbook.</div></div>
           <div class="body">
+            <span class="audience-pill">Foundations &amp; associations</span>
             <p class="tag">Education · Product design and program management</p>
             <h3>NPBEA Equity Toolkit</h3>
             <p>From a 150-page handbook to a launched platform in 6 months. Research with 600 educators shaped it, and its results secured 2 years of federal expansion funding.</p>
           </div>
         </a>
 
-        <a class="case-card" href="work/chiwara-interpreter-app.html">
+        <a class="case-card" href="work/chiwara-interpreter-app.html" data-audience="language health">
           <div class="thumb"><div class="ph">Screenshot — Chiwara's service blueprint and app screens.</div></div>
           <div class="body">
+            <span class="audience-pill">Health &amp; community systems</span>
             <p class="tag">Language access · Product and service design</p>
             <h3>Chiwara interpreter app</h3>
             <p>I mapped the service from request to payout, created the design system and blueprints, and built the interpreter app in Claude Code with n8n.</p>
           </div>
         </a>
 
-        <a class="case-card" href="work/mke-boss.html">
+        <a class="case-card" href="work/mke-boss.html" data-audience="economic">
           <div class="thumb"><div class="ph">Photo — a Milwaukee small-business owner at their shop.</div></div>
           <div class="body">
+            <span class="audience-pill">Economic opportunity</span>
             <p class="tag">Economic opportunity · Research and service design</p>
             <h3>MKE BOSS</h3>
             <p>One front door for Black and Brown business owners, built with 3 community lenders. The platform matches owners to capital and support, and it is live.</p>
           </div>
         </a>
 
-        <a class="case-card" href="work/aamc-strengthening-pathways.html">
+        <a class="case-card" href="work/aamc-strengthening-pathways.html" data-audience="institutional">
           <div class="thumb"><div class="ph">Research synthesis map — AAMC insight areas and journey map.</div></div>
           <div class="body">
+            <span class="audience-pill">Foundations &amp; associations</span>
             <p class="tag">Medical education · Research synthesis</p>
             <h3>AAMC Strengthening Pathways</h3>
             <p>I co-led synthesis of 94 engagements into 6 insight areas and a journey map that showed AAMC where to act first. AAMC adopted several of the prototypes that followed.</p>
           </div>
         </a>
 
-        <a class="case-card" href="work/fd-grill.html">
+        <a class="case-card" href="work/fd-grill.html" data-audience="business">
           <div class="thumb"><div class="ph" style="background:#1a1510;color:#e7c98a;">FD GRILL — brand mark. African grill, Philadelphia.</div></div>
           <div class="body">
+            <span class="audience-pill">Growing businesses</span>
             <p class="tag">Small business · Strategy and operations</p>
             <h3>FD Grill</h3>
             <p>I lead strategy across brand, finance, operations, and real estate, and manage vendors and $345K in funding ahead of a 2027 opening.</p>
           </div>
         </a>
 
-        <a class="case-card" href="work/bathily-business-group.html">
+        <a class="case-card" href="work/bathily-business-group.html" data-audience="business economic">
           <div class="thumb"><div class="ph">Photo — a WhatsApp order thread and a textile shipment.</div></div>
           <div class="body">
+            <span class="audience-pill">Growing businesses</span>
             <p class="tag">Partnership operations · Cross-border commerce</p>
             <h3>Bathily Business Group</h3>
             <p>I rebuilt the process from confirmed order to delivery for a heritage textile trade and manage relationships with more than 15 buyers. The partner base is up 20 percent.</p>
           </div>
         </a>
 
-        <a class="case-card" href="work/the-rally-cat.html">
+        <a class="case-card" href="work/the-rally-cat.html" data-audience="arts">
           <div class="thumb"><div class="ph">Photo — a strategy session with the opera company's team.</div></div>
           <div class="body">
+            <span class="audience-pill">Arts &amp; culture</span>
             <p class="tag">Strategic planning · Partnerships and funding</p>
             <h3>The Rally Cat</h3>
             <p>When a launch was put on hold, I led the five-person team that turned a young opera company's strategy toward its own mission, partners, and funding.</p>
           </div>
         </a>
 
-        <a class="case-card" href="work/roots-week-2020.html">
+        <a class="case-card" href="work/roots-week-2020.html" data-audience="arts">
           <div class="thumb"><div class="ph">Photo — a Late Night performance, moved online in 2020.</div></div>
           <div class="body">
+            <span class="audience-pill">Arts &amp; culture</span>
             <p class="tag">Program design · Artist convening</p>
             <h3>ROOTS Week 2020</h3>
             <p>I designed the tools that moved a gathering of Southern artists and organizers online as a 17-day program, without losing what Late Night makes possible.</p>
@@ -303,6 +373,42 @@
   <span>Sona Diallo · Strategy and design · Philadelphia and New York</span>
   <span><a href="https://www.linkedin.com/in/sokonadiallo" target="_blank" rel="noopener">LinkedIn</a> · <a href="mailto:sokona.dial@gmail.com">Email</a></span>
 </footer>
+
+<script>
+(function () {
+  "use strict";
+  var chips = document.querySelectorAll(".chip");
+  var pathCards = document.querySelectorAll(".path-card[data-filter]");
+  var cards = document.querySelectorAll("#work-grid .case-card");
+
+  function applyFilter(value) {
+    chips.forEach(function (chip) {
+      chip.classList.toggle("active", chip.getAttribute("data-filter") === value);
+    });
+    cards.forEach(function (card) {
+      var audiences = (card.getAttribute("data-audience") || "").split(/\s+/);
+      var show = value === "all" || audiences.indexOf(value) !== -1;
+      card.classList.toggle("is-hidden", !show);
+    });
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      applyFilter(chip.getAttribute("data-filter"));
+    });
+  });
+
+  pathCards.forEach(function (card) {
+    card.addEventListener("click", function (e) {
+      var value = card.getAttribute("data-filter");
+      if (value) {
+        applyFilter(value);
+        // let the default #work anchor jump happen; just set state first
+      }
+    });
+  });
+})();
+</script>
 
 </body>
 </html>
