@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="dg-the-rally-cat-title dg-the-rally-cat-desc">
+  <title id="dg-the-rally-cat-title">The Rally Cat: redirecting a paused launch</title>
+  <desc id="dg-the-rally-cat-desc">A five-person team's plan to bring opera into schools went on hold, so the work turned to partners, funding with 12 grants shortlisted, and mission, tied together into one pitch.</desc>
+  <g id="dg-the-rally-cat-tags">
+    <text class="d-mono" font-family="'IBM Plex Mono', ui-monospace, monospace" x="40" y="62" font-size="20" letter-spacing="1.5" fill="#57534E">PRO BONO · NET IMPACT</text>
+    <text class="d-mono" font-family="'IBM Plex Mono', ui-monospace, monospace" x="760" y="62" font-size="20" letter-spacing="1.5" fill="#57534E" text-anchor="end">NEW YORK, 2020</text>
+    <line x1="40" y1="84" x2="760" y2="84" stroke="#D6D3D1" stroke-width="1"/>
+  </g>
+  <g id="dg-the-rally-cat-team">
+    <text class="d-num" font-family="Newsreader, Georgia, serif" x="40" y="252" font-size="80" font-weight="500" fill="#1C1917">5</text>
+    <text class="d-label" font-family="Inter, system-ui, sans-serif" x="40" y="292" font-size="22" font-weight="400" fill="#1C1917">person team</text>
+  </g>
+  <g id="dg-the-rally-cat-pivot">
+    <line x1="110" y1="228" x2="196" y2="228" stroke="#1C1917" stroke-width="1.5"/>
+    <path d="M196 228 L196 140 L292 140" fill="none" stroke="#57534E" stroke-width="1.5" stroke-dasharray="5 5"/>
+    <path d="M300 140 L290 145 L290 135 Z" fill="#57534E"/>
+    <rect x="300" y="108" width="236" height="64" rx="3" fill="none" stroke="#57534E" stroke-width="1.5" stroke-dasharray="5 5"/>
+    <text class="d-label" font-family="Inter, system-ui, sans-serif" x="418" y="148" font-size="22" font-weight="400" fill="#57534E" text-anchor="middle">Opera in schools</text>
+    <text class="d-mono" font-family="'IBM Plex Mono', ui-monospace, monospace" x="556" y="147" font-size="20" letter-spacing="1.5" fill="#57534E">ON HOLD</text>
+    <line x1="196" y1="228" x2="196" y2="360" stroke="#1C1917" stroke-width="1.5"/>
+    <line x1="196" y1="228" x2="228" y2="228" stroke="#1C1917" stroke-width="1.5"/><path d="M236 228 L226 233 L226 223 Z" fill="#1C1917"/>
+    <line x1="196" y1="294" x2="228" y2="294" stroke="#1C1917" stroke-width="1.5"/><path d="M236 294 L226 299 L226 289 Z" fill="#1C1917"/>
+    <line x1="196" y1="360" x2="228" y2="360" stroke="#1C1917" stroke-width="1.5"/><path d="M236 360 L226 365 L226 355 Z" fill="#1C1917"/>
+    <text class="d-num" font-family="Newsreader, Georgia, serif" x="246" y="238" font-size="30" font-weight="500" fill="#1C1917">Partners</text>
+    <text class="d-num" font-family="Newsreader, Georgia, serif" x="246" y="304" font-size="30" font-weight="500" fill="#1C1917">Funding</text>
+    <text class="d-num" font-family="Newsreader, Georgia, serif" x="246" y="370" font-size="30" font-weight="500" fill="#1C1917">Mission</text>
+    <text class="d-mono" font-family="'IBM Plex Mono', ui-monospace, monospace" x="372" y="302" font-size="20" letter-spacing="1.5" fill="#A16207">12 GRANTS</text>
+    <line x1="384" y1="228" x2="572" y2="228" stroke="#1C1917" stroke-width="1"/>
+    <line x1="518" y1="294" x2="572" y2="294" stroke="#1C1917" stroke-width="1"/>
+    <line x1="380" y1="360" x2="572" y2="360" stroke="#1C1917" stroke-width="1"/>
+    <line x1="572" y1="228" x2="572" y2="360" stroke="#1C1917" stroke-width="1.5"/>
+    <line x1="572" y1="294" x2="592" y2="294" stroke="#1C1917" stroke-width="1.5"/><path d="M600 294 L590 299 L590 289 Z" fill="#1C1917"/>
+    <rect x="600" y="260" width="160" height="68" rx="3" fill="#F7EEDC" stroke="#1C1917" stroke-width="1.5"/>
+    <text class="d-num" font-family="Newsreader, Georgia, serif" x="680" y="304" font-size="28" font-weight="600" fill="#1C1917" text-anchor="middle">One pitch</text>
+  </g>
+</svg>

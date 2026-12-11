@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="dg-roots-week-2020-title dg-roots-week-2020-desc">
+  <title id="dg-roots-week-2020-title">ROOTS Week 2020: Late Night, carried online</title>
+  <desc id="dg-roots-week-2020-desc">Late Night, the heart of ROOTS Week, moved from an in-person gathering to an online program in 2020, run as 17 days fully online.</desc>
+  <g id="dg-roots-week-2020-before-after">
+    <rect x="40" y="70" width="290" height="140" rx="3" fill="none" stroke="#D6D3D1" stroke-width="1.5"/>
+    <text class="d-mono" font-family="'IBM Plex Mono', ui-monospace, monospace" x="64" y="112" font-size="20" letter-spacing="1.5" fill="#57534E">IN PERSON</text>
+    <text class="d-num" font-family="Newsreader, Georgia, serif" x="64" y="176" font-size="40" font-weight="500" fill="#57534E">Late Night</text>
+    <line x1="344" y1="140" x2="448" y2="140" stroke="#1C1917" stroke-width="1.5"/><path d="M456 140 L446 145 L446 135 Z" fill="#1C1917"/>
+    <text class="d-mono" font-family="'IBM Plex Mono', ui-monospace, monospace" x="400" y="124" font-size="20" letter-spacing="1.5" fill="#1C1917" text-anchor="middle">2020</text>
+    <rect x="470" y="70" width="290" height="140" rx="3" fill="#F7EEDC" stroke="#1C1917" stroke-width="1.5"/>
+    <text class="d-mono" font-family="'IBM Plex Mono', ui-monospace, monospace" x="494" y="112" font-size="20" letter-spacing="1.5" fill="#A16207">ONLINE</text>
+    <text class="d-num" font-family="Newsreader, Georgia, serif" x="494" y="176" font-size="40" font-weight="600" fill="#1C1917">Late Night</text>
+  </g>
+  <g id="dg-roots-week-2020-days">
+    <rect x="160" y="290" width="31.5" height="52" rx="2" fill="none" stroke="#1C1917" stroke-width="1"/>
+    <rect x="195.5" y="290" width="31.5" height="52" rx="2" fill="none" stroke="#1C1917" stroke-width="1"/>
+    <rect x="231.1" y="290" width="31.5" height="52" rx="2" fill="none" stroke="#1C1917" stroke-width="1"/>
+    <rect x="266.6" y="290" width="31.5" height="52" rx="2" fill="none" stroke="#1C1917" stroke-width="1"/>
+    <rect x="302.1" y="290" width="31.5" height="52" rx="2" fill="none" stroke="#1C1917" stroke-width="1"/>
+    <rect x="337.6" y="290" width="31.5" height="52" rx="2" fill="none" stroke="#1C1917" stroke-width="1"/>
+    <rect x="373.2" y="290" width="31.5" height="52" rx="2" fill="none" stroke="#1C1917" stroke-width="1"/>
+    <rect x="408.7" y="290" width="31.5" height="52" rx="2" fill="none" stroke="#1C1917" stroke-width="1"/>
+    <rect x="444.2" y="290" width="31.5" height="52" rx="2" fill="none" stroke="#1C1917" stroke-width="1"/>
+    <rect x="479.8" y="290" width="31.5" height="52" rx="2" fill="none" stroke="#1C1917" stroke-width="1"/>
+    <rect x="515.3" y="290" width="31.5" height="52" rx="2" fill="none" stroke="#1C1917" stroke-width="1"/>
+    <rect x="550.8" y="290" width="31.5" height="52" rx="2" fill="none" stroke="#1C1917" stroke-width="1"/>
+    <rect x="586.4" y="290" width="31.5" height="52" rx="2" fill="none" stroke="#1C1917" stroke-width="1"/>
+    <rect x="621.9" y="290" width="31.5" height="52" rx="2" fill="none" stroke="#1C1917" stroke-width="1"/>
+    <rect x="657.4" y="290" width="31.5" height="52" rx="2" fill="none" stroke="#1C1917" stroke-width="1"/>
+    <rect x="692.9" y="290" width="31.5" height="52" rx="2" fill="none" stroke="#1C1917" stroke-width="1"/>
+    <rect x="728.5" y="290" width="31.5" height="52" rx="2" fill="none" stroke="#1C1917" stroke-width="1"/>
+    <text class="d-num" font-family="Newsreader, Georgia, serif" x="40" y="340" font-size="64" font-weight="500" fill="#1C1917">17</text>
+    <text class="d-label" font-family="Inter, system-ui, sans-serif" x="40" y="376" font-size="22" font-weight="400" fill="#1C1917">days</text>
+    <text class="d-mono" font-family="'IBM Plex Mono', ui-monospace, monospace" x="160" y="376" font-size="20" letter-spacing="1.5" fill="#57534E">DAY 1</text>
+    <text class="d-mono" font-family="'IBM Plex Mono', ui-monospace, monospace" x="760" y="376" font-size="20" letter-spacing="1.5" fill="#57534E" text-anchor="end">DAY 17</text>
+  </g>
+</svg>

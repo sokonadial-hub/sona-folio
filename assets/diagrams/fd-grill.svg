@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="dg-fd-grill-title dg-fd-grill-desc">
+  <title id="dg-fd-grill-title">FD Grill: four workstreams, one opening</title>
+  <desc id="dg-fd-grill-desc">Brand, finance, operations, and real estate run as four workstreams that converge on one opening in Philadelphia, planned for early summer 2027. The finance workstream carries $345K in managed funding.</desc>
+  <g id="dg-fd-grill-tags">
+    <text class="d-mono" font-family="'IBM Plex Mono', ui-monospace, monospace" x="40" y="62" font-size="20" letter-spacing="1.5" fill="#57534E">4 WORKSTREAMS</text>
+    <line x1="40" y1="84" x2="760" y2="84" stroke="#D6D3D1" stroke-width="1"/>
+  </g>
+  <g id="dg-fd-grill-lanes">
+    <text class="d-label" font-family="Inter, system-ui, sans-serif" x="40" y="148" font-size="22" font-weight="400" fill="#1C1917">Brand</text>
+    <line x1="196" y1="140" x2="436" y2="140" stroke="#1C1917" stroke-width="1.5"/>
+    <path d="M436 140 C 500 140, 496 238, 548 238" fill="none" stroke="#1C1917" stroke-width="1.5"/>
+    <text class="d-label" font-family="Inter, system-ui, sans-serif" x="40" y="218" font-size="22" font-weight="400" fill="#1C1917">Finance</text>
+    <line x1="196" y1="210" x2="270" y2="210" stroke="#1C1917" stroke-width="1.5"/>
+    <text class="d-num" font-family="Newsreader, Georgia, serif" x="282" y="220" font-size="30" font-weight="600" fill="#1C1917">$345K</text>
+    <line x1="398" y1="210" x2="436" y2="210" stroke="#1C1917" stroke-width="1.5"/>
+    <path d="M436 210 C 500 210, 496 238, 548 238" fill="none" stroke="#1C1917" stroke-width="1.5"/>
+    <text class="d-label" font-family="Inter, system-ui, sans-serif" x="40" y="288" font-size="22" font-weight="400" fill="#1C1917">Operations</text>
+    <line x1="196" y1="280" x2="436" y2="280" stroke="#1C1917" stroke-width="1.5"/>
+    <path d="M436 280 C 500 280, 496 238, 548 238" fill="none" stroke="#1C1917" stroke-width="1.5"/>
+    <text class="d-label" font-family="Inter, system-ui, sans-serif" x="40" y="358" font-size="22" font-weight="400" fill="#1C1917">Real estate</text>
+    <line x1="196" y1="350" x2="436" y2="350" stroke="#1C1917" stroke-width="1.5"/>
+    <path d="M436 350 C 500 350, 496 238, 548 238" fill="none" stroke="#1C1917" stroke-width="1.5"/>
+    <circle cx="556" cy="238" r="8" fill="#A16207"/>
+  </g>
+  <g id="dg-fd-grill-opening">
+    <text class="d-mono" font-family="'IBM Plex Mono', ui-monospace, monospace" x="588" y="196" font-size="20" letter-spacing="1.5" fill="#A16207">OPENING</text>
+    <text class="d-num" font-family="Newsreader, Georgia, serif" x="586" y="258" font-size="64" font-weight="600" fill="#A16207">2027</text>
+    <text class="d-label" font-family="Inter, system-ui, sans-serif" x="588" y="292" font-size="22" font-weight="400" fill="#1C1917">early summer</text>
+    <text class="d-mono" font-family="'IBM Plex Mono', ui-monospace, monospace" x="588" y="322" font-size="20" letter-spacing="1.5" fill="#57534E">PHILADELPHIA</text>
+  </g>
+</svg>

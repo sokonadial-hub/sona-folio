@@ -3,41 +3,143 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Contact · Sona Diallo</title>
-<meta name="description" content="Get in touch with Sona Diallo about strategy, design research, or language service design work." />
+<title>Start a project · Sona Diallo</title>
+<meta name="description" content="Get in touch with Sona Diallo about strategy, design research, program design, or product and service design work." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Start a project · Sona Diallo" />
+<meta property="og:description" content="Strategy, design research, program design, and product and service design." />
+<meta property="og:image" content="assets/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#fafaf9" />
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<link rel="preload" href="assets/fonts/newsreader-var.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="css/site.css" />
+<script>document.documentElement.classList.add("js");setTimeout(function(){var r=document.documentElement;if(!r.classList.contains("js-ready"))r.classList.remove("js")},2500);</script>
+<script src="js/site.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<nav class="site-nav">
+
+<header class="site-nav">
   <div class="wrap">
-    <a class="brand" href="index.html">Sona Diallo <span>· Strategy and design</span></a>
-    <ul class="nav-links">
-      <li><a href="index.html#work">Work</a></li>
-      <li><a href="language-service-design.html">Language services</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="contact.html" class="current">Contact</a></li>
-    </ul>
+    <a class="brand" href="index.html" aria-label="Sona Diallo, home">
+      <span class="brand-mark" aria-hidden="true">SD</span>
+      <span><span class="brand-name">Sona Diallo</span><span class="brand-role">Strategy, research &amp; service design</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu"><span class="nav-toggle-bars" aria-hidden="true"></span>Menu</button>
+    <nav class="nav-menu" id="nav-menu" aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="index.html#engage">Services</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <a class="btn btn-primary btn-sm" href="contact.html" aria-current="page">Start a project</a>
+    </nav>
   </div>
-</nav>
+</header>
 
 <main id="main">
-  <section class="contact-block wrap" style="padding-top:110px;">
-    <p class="eyebrow">Let's work together</p>
-    <h2>Let's build something that works</h2>
-    <p class="muted" style="max-width:56ch;margin:0 auto;">If your institution or company is launching something new, rethinking a service, or building a partnership that has to deliver real results — including a language access program for African languages — I'd like to hear about it.</p>
-    <a class="contact-email" href="mailto:sokona.dial@gmail.com">sokona.dial@gmail.com</a>
-    <div class="contact-actions">
-      <a class="btn btn-primary" href="mailto:sokona.dial@gmail.com">Write an email</a>
-      <a class="btn btn-ghost" href="https://www.linkedin.com/in/sokonadiallo" target="_blank" rel="noopener">LinkedIn</a>
+  <section class="page-hero" style="padding-bottom:var(--s-7);">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="eyebrow">Start a project</p>
+        <h1>Let's build something that works</h1>
+        <p class="lede">If your institution or company is launching something new, rethinking a service, or building a partnership that has to deliver real results, I'd like to hear about it.</p>
+
+        <div class="contact-direct">
+          <p class="muted" style="margin-bottom:6px;">Write to me directly</p>
+          <a class="email" href="mailto:sokona.dial@gmail.com">sokona.dial@gmail.com</a>
+          <p style="margin-top:var(--s-2);"><a class="link-more" href="https://www.linkedin.com/in/sokonadiallo" target="_blank" rel="noopener">Or find me on LinkedIn <span class="arrow" aria-hidden="true">→</span></a></p>
+        </div>
+
+        <p class="eyebrow" style="margin-top:var(--s-5);">What happens next</p>
+        <ol class="steps">
+          <li><div><strong>You tell me what's happening</strong>Who's involved, what you're launching or rethinking, and where it's stuck.</div></li>
+          <li><div><strong>We talk it through</strong>A conversation about the problem, to see whether I'm the right fit and where to start.</div></li>
+          <li><div><strong>I suggest a first step</strong>Research, a strategy and program design, or an embedded role, scoped to your situation.</div></li>
+        </ol>
+        <p class="muted" style="margin-top:var(--s-4);font-size:var(--fs-xs);">Philadelphia and New York · English, French, and Bambara</p>
+      </div>
+
+      <form class="form-card" id="inquiry-form" action="mailto:sokona.dial@gmail.com" method="post" enctype="text/plain" data-to="sokona.dial@gmail.com" novalidate data-reveal>
+        <h2>Tell me about the project</h2>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-name">Your name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" />
+          </div>
+          <div class="field">
+            <label for="f-org">Organization</label>
+            <input id="f-org" name="organization" type="text" autocomplete="organization" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-path">Which is closest to your organization?</label>
+          <select id="f-path" name="path">
+            <option value="">Choose one</option>
+            <option>Foundation or national association</option>
+            <option>Health or community system</option>
+            <option>Economic opportunity or community finance</option>
+            <option>Arts or cultural organization</option>
+            <option>Growing or family business</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-message">What's happening?</label>
+          <span class="hint" id="message-hint">What are you launching or rethinking, and where is it stuck?</span>
+          <textarea id="f-message" name="message" required aria-describedby="message-hint message-error" style="margin-top:8px;"></textarea>
+          <span class="field-error" id="message-error" hidden>Tell me a little about the project so I can reply usefully.</span>
+        </div>
+        <div class="field">
+          <label for="f-timing">Timing</label>
+          <select id="f-timing" name="timing">
+            <option value="">Choose one</option>
+            <option>Exploring for now</option>
+            <option>In the next three months</option>
+            <option>As soon as possible</option>
+          </select>
+        </div>
+        <button class="btn btn-primary" type="submit">Compose email <span class="arrow" aria-hidden="true">→</span></button>
+        <p class="form-note">This opens your email app with your answers filled in, addressed to me. Nothing is stored or sent by this site.</p>
+      </form>
     </div>
-    <p class="context-line" style="margin-top:32px;">Philadelphia and New York · English, French, and Bambara</p>
   </section>
 </main>
 
-<footer class="site-footer wrap">
-  <span>Sona Diallo · Strategy and design · Philadelphia and New York</span>
-  <span><a href="https://www.linkedin.com/in/sokonadiallo" target="_blank" rel="noopener">LinkedIn</a> · <a href="mailto:sokona.dial@gmail.com">Email</a></span>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html" aria-label="Sona Diallo, home">
+          <span class="brand-mark" aria-hidden="true">SD</span>
+          <span class="brand-name">Sona Diallo</span>
+        </a>
+        <p class="footer-tag">Strategy, design research, and service design for institutions and growing businesses. Philadelphia and New York · English, French, and Bambara.</p>
+      </div>
+      <div>
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="index.html#work">Work</a></li>
+          <li><a href="index.html#engage">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Get in touch</h2>
+        <ul>
+          <li><a href="mailto:sokona.dial@gmail.com">Email</a></li>
+          <li><a href="https://www.linkedin.com/in/sokonadiallo" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-base">
+      <span>© 2026 Sona Diallo</span>
+      <span>A static site: no tracking, no cookies.</span>
+    </div>
+  </div>
 </footer>
 </body>
 </html>
