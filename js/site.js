@@ -131,6 +131,7 @@
   /* Contact inquiry: compose an email in the visitor's mail app */
   var form = document.getElementById("inquiry-form");
   if (form) {
+    form.noValidate = true;
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       var get = function (name) {
