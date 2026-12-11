@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="dg-aamc-strengthening-pathways-title dg-aamc-strengthening-pathways-desc">
+  <title id="dg-aamc-strengthening-pathways-title">AAMC Strengthening Pathways: from 94 engagements to adopted prototypes</title>
+  <desc id="dg-aamc-strengthening-pathways-desc">94 engagements, drawn as 94 dots, were synthesized into 6 insight areas, then a journey map showing where the pathway narrows and where to act, then prototypes, several of which AAMC adopted.</desc>
+  <g id="dg-aamc-strengthening-pathways-tags">
+    <text class="d-mono" font-family="'IBM Plex Mono', ui-monospace, monospace" x="40" y="62" font-size="20" letter-spacing="1.5" fill="#57534E">SYNTHESIS</text>
+    <text class="d-mono" font-family="'IBM Plex Mono', ui-monospace, monospace" x="400" y="62" font-size="20" letter-spacing="1.5" fill="#57534E">DESIGN</text>
+    <line x1="40" y1="84" x2="760" y2="84" stroke="#D6D3D1" stroke-width="1"/>
+  </g>
+  <g id="dg-aamc-strengthening-pathways-graphic">
+    <circle cx="46" cy="126" r="3.6" fill="#1C1917"/>
+    <circle cx="59" cy="126" r="3.6" fill="#1C1917"/>
+    <circle cx="72" cy="126" r="3.6" fill="#1C1917"/>
+    <circle cx="85" cy="126" r="3.6" fill="#1C1917"/>
+    <circle cx="98" cy="126" r="3.6" fill="#1C1917"/>
+    <circle cx="111" cy="126" r="3.6" fill="#1C1917"/>
+    <circle cx="124" cy="126" r="3.6" fill="#1C1917"/>
+    <circle cx="137" cy="126" r="3.6" fill="#1C1917"/>
+    <circle cx="150" cy="126" r="3.6" fill="#1C1917"/>
+    <circle cx="163" cy="126" r="3.6" fill="#1C1917"/>
+    <circle cx="46" cy="139" r="3.6" fill="#1C1917"/>
+    <circle cx="59" cy="139" r="3.6" fill="#1C1917"/>
+    <circle cx="72" cy="139" r="3.6" fill="#1C1917"/>
+    <circle cx="85" cy="139" r="3.6" fill="#1C1917"/>
+    <circle cx="98" cy="139" r="3.6" fill="#1C1917"/>
+    <circle cx="111" cy="139" r="3.6" fill="#1C1917"/>
+    <circle cx="124" cy="139" r="3.6" fill="#1C1917"/>
+    <circle cx="137" cy="139" r="3.6" fill="#1C1917"/>
+    <circle cx="150" cy="139" r="3.6" fill="#1C1917"/>
+    <circle cx="163" cy="139" r="3.6" fill="#1C1917"/>
+    <circle cx="46" cy="152" r="3.6" fill="#1C1917"/>
+    <circle cx="59" cy="152" r="3.6" fill="#1C1917"/>
+    <circle cx="72" cy="152" r="3.6" fill="#1C1917"/>
+    <circle cx="85" cy="152" r="3.6" fill="#1C1917"/>
+    <circle cx="98" cy="152" r="3.6" fill="#1C1917"/>
+    <circle cx="111" cy="152" r="3.6" fill="#1C1917"/>
+    <circle cx="124" cy="152" r="3.6" fill="#1C1917"/>
+    <circle cx="137" cy="152" r="3.6" fill="#1C1917"/>
+    <circle cx="150" cy="152" r="3.6" fill="#1C1917"/>
+    <circle cx="163" cy="152" r="3.6" fill="#1C1917"/>
+    <circle cx="46" cy="165" r="3.6" fill="#1C1917"/>
+    <circle cx="59" cy="165" r="3.6" fill="#1C1917"/>
+    <circle cx="72" cy="165" r="3.6" fill="#1C1917"/>
+    <circle cx="85" cy="165" r="3.6" fill="#1C1917"/>
+    <circle cx="98" cy="165" r="3.6" fill="#1C1917"/>
+    <circle cx="111" cy="165" r="3.6" fill="#1C1917"/>
+    <circle cx="124" cy="165" r="3.6" fill="#1C1917"/>
+    <circle cx="137" cy="165" r="3.6" fill="#1C1917"/>
+    <circle cx="150" cy="165" r="3.6" fill="#1C1917"/>
+    <circle cx="163" cy="165" r="3.6" fill="#1C1917"/>
+    <circle cx="46" cy="178" r="3.6" fill="#1C1917"/>
+    <circle cx="59" cy="178" r="3.6" fill="#1C1917"/>
+    <circle cx="72" cy="178" r="3.6" fill="#1C1917"/>
+    <circle cx="85" cy="178" r="3.6" fill="#1C1917"/>
+    <circle cx="98" cy="178" r="3.6" fill="#1C1917"/>
+    <circle cx="111" cy="178" r="3.6" fill="#1C1917"/>
+    <circle cx="124" cy="178" r="3.6" fill="#1C1917"/>
+    <circle cx="137" cy="178" r="3.6" fill="#1C1917"/>
+    <circle cx="150" cy="178" r="3.6" fill="#1C1917"/>
+    <circle cx="163" cy="178" r="3.6" fill="#1C1917"/>
+    <circle cx="46" cy="191" r="3.6" fill="#1C1917"/>
+    <circle cx="59" cy="191" r="3.6" fill="#1C1917"/>
+    <circle cx="72" cy="191" r="3.6" fill="#1C1917"/>
+    <circle cx="85" cy="191" r="3.6" fill="#1C1917"/>
+    <circle cx="98" cy="191" r="3.6" fill="#1C1917"/>
+    <circle cx="111" cy="191" r="3.6" fill="#1C1917"/>
+    <circle cx="124" cy="191" r="3.6" fill="#1C1917"/>
+    <circle cx="137" cy="191" r="3.6" fill="#1C1917"/>
+    <circle cx="150" cy="191" r="3.6" fill="#1C1917"/>
+    <circle cx="163" cy="191" r="3.6" fill="#1C1917"/>
+    <circle cx="46" cy="204" r="3.6" fill="#1C1917"/>
+    <circle cx="59" cy="204" r="3.6" fill="#1C1917"/>
+    <circle cx="72" cy="204" r="3.6" fill="#1C1917"/>
+    <circle cx="85" cy="204" r="3.6" fill="#1C1917"/>
+    <circle cx="98" cy="204" r="3.6" fill="#1C1917"/>
+    <circle cx="111" cy="204" r="3.6" fill="#1C1917"/>
+    <circle cx="124" cy="204" r="3.6" fill="#1C1917"/>
+    <circle cx="137" cy="204" r="3.6" fill="#1C1917"/>
+    <circle cx="150" cy="204" r="3.6" fill="#1C1917"/>
+    <circle cx="163" cy="204" r="3.6" fill="#1C1917"/>
+    <circle cx="46" cy="217" r="3.6" fill="#1C1917"/>
+    <circle cx="59" cy="217" r="3.6" fill="#1C1917"/>
+    <circle cx="72" cy="217" r="3.6" fill="#1C1917"/>
+    <circle cx="85" cy="217" r="3.6" fill="#1C1917"/>
+    <circle cx="98" cy="217" r="3.6" fill="#1C1917"/>
+    <circle cx="111" cy="217" r="3.6" fill="#1C1917"/>
+    <circle cx="124" cy="217" r="3.6" fill="#1C1917"/>
+    <circle cx="137" cy="217" r="3.6" fill="#1C1917"/>
+    <circle cx="150" cy="217" r="3.6" fill="#1C1917"/>
+    <circle cx="163" cy="217" r="3.6" fill="#1C1917"/>
+    <circle cx="46" cy="230" r="3.6" fill="#1C1917"/>
+    <circle cx="59" cy="230" r="3.6" fill="#1C1917"/>
+    <circle cx="72" cy="230" r="3.6" fill="#1C1917"/>
+    <circle cx="85" cy="230" r="3.6" fill="#1C1917"/>
+    <circle cx="98" cy="230" r="3.6" fill="#1C1917"/>
+    <circle cx="111" cy="230" r="3.6" fill="#1C1917"/>
+    <circle cx="124" cy="230" r="3.6" fill="#1C1917"/>
+    <circle cx="137" cy="230" r="3.6" fill="#1C1917"/>
+    <circle cx="150" cy="230" r="3.6" fill="#1C1917"/>
+    <circle cx="163" cy="230" r="3.6" fill="#1C1917"/>
+    <circle cx="46" cy="243" r="3.6" fill="#1C1917"/>
+    <circle cx="59" cy="243" r="3.6" fill="#1C1917"/>
+    <circle cx="72" cy="243" r="3.6" fill="#1C1917"/>
+    <circle cx="85" cy="243" r="3.6" fill="#1C1917"/>
+    <line x1="184" y1="184" x2="208" y2="184" stroke="#1C1917" stroke-width="1.5"/><path d="M216 184 L206 189 L206 179 Z" fill="#1C1917"/>
+    <rect x="226" y="142" width="36" height="36" rx="2" fill="#FFFFFF" stroke="#1C1917" stroke-width="1.5"/>
+    <rect x="270" y="142" width="36" height="36" rx="2" fill="#FFFFFF" stroke="#1C1917" stroke-width="1.5"/>
+    <rect x="314" y="142" width="36" height="36" rx="2" fill="#FFFFFF" stroke="#1C1917" stroke-width="1.5"/>
+    <rect x="226" y="186" width="36" height="36" rx="2" fill="#FFFFFF" stroke="#1C1917" stroke-width="1.5"/>
+    <rect x="270" y="186" width="36" height="36" rx="2" fill="#FFFFFF" stroke="#1C1917" stroke-width="1.5"/>
+    <rect x="314" y="186" width="36" height="36" rx="2" fill="#FFFFFF" stroke="#1C1917" stroke-width="1.5"/>
+    <line x1="364" y1="184" x2="388" y2="184" stroke="#1C1917" stroke-width="1.5"/><path d="M396 184 L386 189 L386 179 Z" fill="#1C1917"/>
+    <path d="M406 136 C 456 140, 494 166, 546 176" fill="none" stroke="#1C1917" stroke-width="1.5"/>
+    <path d="M406 232 C 456 228, 494 202, 546 192" fill="none" stroke="#1C1917" stroke-width="1.5"/>
+    <line x1="546" y1="176" x2="546" y2="192" stroke="#1C1917" stroke-width="1.5"/>
+    <circle cx="494" cy="184" r="6" fill="#A16207"/>
+    <line x1="556" y1="184" x2="578" y2="184" stroke="#1C1917" stroke-width="1.5"/><path d="M586 184 L576 189 L576 179 Z" fill="#1C1917"/>
+    <rect x="596" y="160" width="40" height="48" rx="2" fill="#F7EEDC" stroke="#A16207" stroke-width="1.5"/>
+    <rect x="648" y="160" width="40" height="48" rx="2" fill="#F7EEDC" stroke="#A16207" stroke-width="1.5"/>
+    <rect x="700" y="160" width="40" height="48" rx="2" fill="#F7EEDC" stroke="#A16207" stroke-width="1.5"/>
+  </g>
+  <g id="dg-aamc-strengthening-pathways-labels">
+    <text class="d-num" font-family="Newsreader, Georgia, serif" x="40" y="314" font-size="48" font-weight="500" fill="#1C1917">94</text>
+    <text class="d-label" font-family="Inter, system-ui, sans-serif" x="40" y="346" font-size="22" font-weight="400" fill="#1C1917">engagements</text>
+    <text class="d-num" font-family="Newsreader, Georgia, serif" x="226" y="314" font-size="48" font-weight="500" fill="#1C1917">6</text>
+    <text class="d-label" font-family="Inter, system-ui, sans-serif" x="226" y="346" font-size="22" font-weight="400" fill="#1C1917">insight areas</text>
+    <text class="d-label" font-family="Inter, system-ui, sans-serif" x="406" y="346" font-size="22" font-weight="600" fill="#1C1917">Journey map</text>
+    <text class="d-label" font-family="Inter, system-ui, sans-serif" x="406" y="376" font-size="20" font-weight="400" fill="#57534E">where to act</text>
+    <text class="d-label" font-family="Inter, system-ui, sans-serif" x="596" y="346" font-size="22" font-weight="600" fill="#1C1917">Prototypes</text>
+    <text class="d-label" font-family="Inter, system-ui, sans-serif" x="596" y="376" font-size="20" font-weight="600" fill="#A16207">several adopted</text>
+  </g>
+</svg>

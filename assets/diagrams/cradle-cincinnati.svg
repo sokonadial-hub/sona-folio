@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="dg-cradle-cincinnati-title dg-cradle-cincinnati-desc">
+  <title id="dg-cradle-cincinnati-title">Cradle Cincinnati: from 111 voices to a certified county</title>
+  <desc id="dg-cradle-cincinnati-desc">Mothers, doctors, funders, and health workers, with mothers first, contributed 111 voices. The research led to a five-year plan for 2023 to 2027 and to Mama Certified, now held by 4 of 4 Hamilton County birthing hospital systems.</desc>
+  <g id="dg-cradle-cincinnati-tags">
+    <text class="d-mono" font-family="'IBM Plex Mono', ui-monospace, monospace" x="40" y="62" font-size="20" letter-spacing="1.5" fill="#57534E">RESEARCH</text>
+    <text class="d-mono" font-family="'IBM Plex Mono', ui-monospace, monospace" x="420" y="62" font-size="20" letter-spacing="1.5" fill="#57534E">DECISION</text>
+    <text class="d-mono" font-family="'IBM Plex Mono', ui-monospace, monospace" x="650" y="62" font-size="20" letter-spacing="1.5" fill="#57534E">OUTCOME</text>
+    <line x1="40" y1="84" x2="760" y2="84" stroke="#D6D3D1" stroke-width="1"/>
+  </g>
+  <g id="dg-cradle-cincinnati-research">
+    <text class="d-label" font-family="Inter, system-ui, sans-serif" x="40" y="158" font-size="22" font-weight="600" fill="#1C1917">Mothers</text>
+    <text class="d-label" font-family="Inter, system-ui, sans-serif" x="40" y="212" font-size="22" font-weight="400" fill="#44403C">Doctors</text>
+    <text class="d-label" font-family="Inter, system-ui, sans-serif" x="40" y="266" font-size="22" font-weight="400" fill="#44403C">Funders</text>
+    <text class="d-label" font-family="Inter, system-ui, sans-serif" x="40" y="320" font-size="22" font-weight="400" fill="#44403C">Health workers</text>
+    <text class="d-mono" font-family="'IBM Plex Mono', ui-monospace, monospace" x="136" y="158" font-size="20" letter-spacing="1.5" fill="#A16207">FIRST</text>
+    <line x1="226" y1="150" x2="240" y2="150" stroke="#1C1917" stroke-width="1.5"/>
+    <line x1="226" y1="204" x2="240" y2="204" stroke="#1C1917" stroke-width="1.5"/>
+    <line x1="226" y1="258" x2="240" y2="258" stroke="#1C1917" stroke-width="1.5"/>
+    <line x1="226" y1="312" x2="240" y2="312" stroke="#1C1917" stroke-width="1.5"/>
+    <line x1="240" y1="150" x2="240" y2="312" stroke="#1C1917" stroke-width="1.5"/>
+    <line x1="240" y1="231" x2="264" y2="231" stroke="#1C1917" stroke-width="1.5"/><path d="M272 231 L262 236 L262 226 Z" fill="#1C1917"/>
+    <text class="d-num" font-family="Newsreader, Georgia, serif" x="282" y="245" font-size="60" font-weight="500" fill="#1C1917">111</text>
+    <text class="d-label" font-family="Inter, system-ui, sans-serif" x="284" y="277" font-size="22" font-weight="400" fill="#1C1917">voices</text>
+  </g>
+  <g id="dg-cradle-cincinnati-decision">
+    <line x1="392" y1="231" x2="404" y2="231" stroke="#1C1917" stroke-width="1.5"/>
+    <line x1="404" y1="150" x2="404" y2="300" stroke="#1C1917" stroke-width="1.5"/>
+    <line x1="404" y1="150" x2="412" y2="150" stroke="#1C1917" stroke-width="1.5"/><path d="M420 150 L410 155 L410 145 Z" fill="#1C1917"/>
+    <line x1="404" y1="300" x2="412" y2="300" stroke="#1C1917" stroke-width="1.5"/><path d="M420 300 L410 305 L410 295 Z" fill="#1C1917"/>
+    <rect x="420" y="110" width="196" height="80" rx="3" fill="#FFFFFF" stroke="#1C1917" stroke-width="1.5"/>
+    <text class="d-label" font-family="Inter, system-ui, sans-serif" x="436" y="146" font-size="22" font-weight="600" fill="#1C1917">Five-year plan</text>
+    <text class="d-mono" font-family="'IBM Plex Mono', ui-monospace, monospace" x="436" y="175" font-size="20" letter-spacing="1.5" fill="#57534E">2023–2027</text>
+    <rect x="420" y="260" width="196" height="80" rx="3" fill="#FFFFFF" stroke="#1C1917" stroke-width="1.5"/>
+    <text class="d-label" font-family="Inter, system-ui, sans-serif" x="436" y="296" font-size="22" font-weight="600" fill="#1C1917">Mama Certified</text>
+    <text class="d-mono" font-family="'IBM Plex Mono', ui-monospace, monospace" x="436" y="325" font-size="20" letter-spacing="1.5" fill="#57534E">TESTED</text>
+  </g>
+  <g id="dg-cradle-cincinnati-outcome">
+    <line x1="616" y1="300" x2="638" y2="300" stroke="#1C1917" stroke-width="1.5"/><path d="M646 300 L636 305 L636 295 Z" fill="#1C1917"/>
+    <text class="d-num" font-family="Newsreader, Georgia, serif" x="654" y="304" font-size="52" font-weight="600" fill="#A16207">4/4</text>
+    <text class="d-label" font-family="Inter, system-ui, sans-serif" x="656" y="334" font-size="22" font-weight="400" fill="#1C1917">hospital</text>
+    <text class="d-label" font-family="Inter, system-ui, sans-serif" x="656" y="360" font-size="22" font-weight="400" fill="#1C1917">systems</text>
+  </g>
+</svg>
