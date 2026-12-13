@@ -5,9 +5,11 @@ Sona Diallo's portfolio and consulting site: a static HTML/CSS site with a littl
 ## Structure
 
 ```
-index.html        Home: hero, clients, results, five audience paths, four practices,
-                  selected work (filterable), how I work, ways to work together, more work
-about.html        Background, career timeline, how-I-work diagram
+index.html        Home: hero (photo collage), clients, results, principles (designing for
+                  the common good), five audience paths, four practices, selected work
+                  (filterable), how I work, ways to work together, field notes, more work
+about.html        Why this work, career timeline, photos from the work, how-I-work diagram
+notes.html        Field notes: three short essays, each tied to a case study
 contact.html      Project inquiry (opens the visitor's email app; nothing is stored)
 404.html          Not-found page
 work/             Nine case studies, one template:
@@ -15,13 +17,15 @@ work/             Nine case studies, one template:
 css/site.css      Design system: tokens, components, pages, responsive, reduced motion
 js/site.js        Mobile menu, scroll reveals, work filter, case progress rail, inquiry form
 assets/fonts/     Self-hosted Newsreader, Inter, IBM Plex Mono (SIL Open Font License)
-assets/diagrams/  SVG source for the diagrams (inlined into the pages)
+assets/diagrams/  SVG source for the diagrams (inlined into the pages; hero.svg is no longer
+                  used on the homepage but is kept for reuse)
+assets/photos/    Photos and screenshots from the work (WebP)
 assets/           favicon.svg, og-image.png (link-preview image)
 ```
 
 ## Adding photos
 
-Every page has HTML comments marking where a photo belongs (search for `Photo slot` and `To add`). Put images in `assets/photos/` and follow the comment, for example the headshot on the homepage and the portrait on the About page.
+Photos from the earlier Figma sites and recent uploads are in `assets/photos/` and placed on the homepage, About page, and seven case studies. Remaining slots are marked with HTML comments (search for `Photo slot` and `To add`), including the headshot on the homepage and the portrait on the About page. Stock photos from the old site were not carried over.
 
 ## Diagrams
 

@@ -166,5 +166,22 @@
     });
   }
 
+  /* Client strip: slow marquee on wide screens (static list otherwise) */
+  var clients = document.querySelector(".clients");
+  var clientList = clients && clients.querySelector(".client-list");
+  if (clientList && !reduceMotion && window.matchMedia("(min-width: 861px)").matches) {
+    var marquee = document.createElement("div");
+    marquee.className = "marquee";
+    var track = document.createElement("div");
+    track.className = "marquee-track";
+    var copy = clientList.cloneNode(true);
+    copy.setAttribute("aria-hidden", "true");
+    clientList.parentNode.insertBefore(marquee, clientList);
+    track.appendChild(clientList);
+    track.appendChild(copy);
+    marquee.appendChild(track);
+    clients.classList.add("is-marquee");
+  }
+
   root.classList.add("js-ready");
 })();
