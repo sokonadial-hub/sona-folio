@@ -39,3 +39,12 @@ Then open `http://localhost:8000`.
 
 - Ocho Supper Club is intentionally excluded. "Appleseed Impact" was also named for exclusion but does not appear on either source site.
 - The language service design offer has been removed; Chiwara remains as a product and service design case study.
+
+## Before publishing
+
+Placeholder figures are marked with the `.tbc` class (gold highlight, square brackets) and an HTML comment. Replace each with the real result, or delete the sentence:
+
+- `work/chiwara-interpreter-app.html`, Testing with interpreters: task completion **[from about 60% to about 85%]**
+- `work/chiwara-interpreter-app.html`, The outcome: time from a request to a confirmed interpreter **[from about a day to a few hours]**
+
+Find them with `grep -rn 'class="tbc"' .`

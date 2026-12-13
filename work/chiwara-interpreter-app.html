@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Chiwara Interpreter App · Sona Diallo</title>
-<meta name="description" content="Service mapping, design system, and a working interpreter app built in Claude Code with n8n." />
+<title>Chiwara Interpreter Service · Sona Diallo</title>
+<meta name="description" content="Service design for Bambara, Mandingo, and Wolof interpreting in medical, legal, and immigration settings: onboarding, credential vetting, n8n assignment routing, and usability testing with interpreters." />
 <meta property="og:type" content="article" />
-<meta property="og:title" content="Chiwara Interpreter App · Sona Diallo" />
-<meta property="og:description" content="Service mapping, design system, and a working interpreter app built in Claude Code with n8n." />
+<meta property="og:title" content="Chiwara Interpreter Service · Sona Diallo" />
+<meta property="og:description" content="Service design for Bambara, Mandingo, and Wolof interpreting in medical, legal, and immigration settings: onboarding, credential vetting, n8n assignment routing, and usability testing with interpreters." />
 <meta property="og:image" content="../assets/og-image.png" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="theme-color" content="#fafaf9" />
@@ -43,15 +43,15 @@
   <section class="case-hero">
     <div class="wrap">
       <a class="crumb" href="../index.html#work"><span aria-hidden="true">←</span> All work</a>
-      <p class="eyebrow">Interpreter services · Product and service design</p>
-      <h1>Mapping, designing, and building an interpreter service end to end</h1>
-      <p class="dek">Chiwara needed more than an app — it needed the service behind the app: who requests an interpreter, who accepts the job, what happens if no one does, and how the interpreter gets paid. I mapped that service, designed its system, and built the app itself, in code, fast enough to test with real requests.</p>
+      <p class="eyebrow">Language access · Service design and behavior change</p>
+      <h1>Mapping, building, and testing an interpreter service end to end</h1>
+      <p class="dek">Chiwara Language Solutions provides interpreters for Bambara, Mandingo, and Wolof, languages of limited diffusion, in medical, legal, and immigration settings. It needed more than an app. It needed the service behind the app: how an interpreter joins and is vetted, who accepts a job, what happens if no one does, and how the interpreter gets paid. As a contracted designer, working in partnership with ACANA, I mapped that service, built the portal in code, and tested it with interpreters.</p>
       <dl class="glance">
-        <div><dt>Role</dt><dd>Service designer and builder</dd></div>
-        <div><dt>Client</dt><dd>Chiwara</dd></div>
-        <div><dt>Tools</dt><dd>Claude Code, n8n</dd></div>
-        <div><dt>Practice</dt><dd>Service blueprinting · Product design · Prototyping in code</dd></div>
-        <div class="glance-result"><dt>Result</dt><dd>From an idea to a working, bookable interpreter service in a single engagement</dd></div>
+        <div><dt>Role</dt><dd>Contracted service designer and builder</dd></div>
+        <div><dt>Client</dt><dd>Chiwara Language Solutions, in partnership with ACANA</dd></div>
+        <div><dt>Settings</dt><dd>Medical, legal, and immigration interpreting</dd></div>
+        <div><dt>Practice</dt><dd>Service blueprinting · Usability testing · Building in Claude Code and n8n</dd></div>
+        <div class="glance-result"><dt>Result</dt><dd>From an idea to a working, tested portal for onboarding, vetting, and assigning interpreters, in a single engagement</dd></div>
       </dl>
     </div>
   </section>
@@ -60,43 +60,46 @@
     <div class="wrap">
       <figure class="case-figure" data-reveal>
         <div class="diagram"><!--DIAGRAM:chiwara-interpreter-app--><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="dg-chiwara-interpreter-app-title dg-chiwara-interpreter-app-desc">
-  <title id="dg-chiwara-interpreter-app-title">Chiwara: one interpreter request, mapped end to end</title>
-  <desc id="dg-chiwara-interpreter-app-desc">A service blueprint: request, match, session, and payout on screen; an n8n automation connecting booking, matching, and payout; and the steps with no screen, such as confirmations, fallbacks, and staff work.</desc>
+  <title id="dg-chiwara-interpreter-app-title">Chiwara: one interpreter service, mapped from onboarding to payout</title>
+  <desc id="dg-chiwara-interpreter-app-desc">A service blueprint: interpreter onboarding and vetting, then request, match, session, and payout on screen; n8n automation routing assignments between request, match, and payout; and the steps with no screen, such as credential checks, confirmations, fallbacks, and staff work.</desc>
   <g id="dg-chiwara-interpreter-app-tags">
-    <text class="d-mono" font-family="'IBM Plex Mono', ui-monospace, monospace" x="40" y="62" font-size="20" letter-spacing="1.5" fill="#57534E">REQUEST TO PAYOUT</text>
+    <text class="d-mono" font-family="'IBM Plex Mono', ui-monospace, monospace" x="40" y="62" font-size="20" letter-spacing="1.5" fill="#57534E">ONBOARDING TO PAYOUT</text>
     <text class="d-mono" font-family="'IBM Plex Mono', ui-monospace, monospace" x="760" y="62" font-size="20" letter-spacing="1.5" fill="#57534E" text-anchor="end">BUILT IN CLAUDE CODE</text>
     <line x1="40" y1="84" x2="760" y2="84" stroke="#D6D3D1" stroke-width="1"/>
   </g>
   <g id="dg-chiwara-interpreter-app-steps">
-    <rect x="40" y="108" width="150" height="68" rx="3" fill="#FFFFFF" stroke="#1C1917" stroke-width="1.5"/>
-    <text class="d-num" font-family="Newsreader, Georgia, serif" x="115" y="152" font-size="30" font-weight="500" fill="#1C1917" text-anchor="middle">Request</text>
-    <line x1="194" y1="142" x2="218" y2="142" stroke="#1C1917" stroke-width="1.5"/><path d="M226 142 L216 147 L216 137 Z" fill="#1C1917"/>
-    <rect x="230" y="108" width="150" height="68" rx="3" fill="#FFFFFF" stroke="#1C1917" stroke-width="1.5"/>
-    <text class="d-num" font-family="Newsreader, Georgia, serif" x="305" y="152" font-size="30" font-weight="500" fill="#1C1917" text-anchor="middle">Match</text>
-    <line x1="384" y1="142" x2="408" y2="142" stroke="#1C1917" stroke-width="1.5"/><path d="M416 142 L406 147 L406 137 Z" fill="#1C1917"/>
-    <rect x="420" y="108" width="150" height="68" rx="3" fill="#FFFFFF" stroke="#1C1917" stroke-width="1.5"/>
-    <text class="d-num" font-family="Newsreader, Georgia, serif" x="495" y="152" font-size="30" font-weight="500" fill="#1C1917" text-anchor="middle">Session</text>
-    <line x1="574" y1="142" x2="598" y2="142" stroke="#1C1917" stroke-width="1.5"/><path d="M606 142 L596 147 L596 137 Z" fill="#1C1917"/>
-    <rect x="610" y="108" width="150" height="68" rx="3" fill="#FFFFFF" stroke="#1C1917" stroke-width="1.5"/>
-    <text class="d-num" font-family="Newsreader, Georgia, serif" x="685" y="152" font-size="30" font-weight="500" fill="#1C1917" text-anchor="middle">Payout</text>
+    <rect x="40" y="108" width="124" height="68" rx="3" fill="#F7EEDC" stroke="#1C1917" stroke-width="1.5"/>
+    <text class="d-num" font-family="Newsreader, Georgia, serif" x="102" y="151" font-size="28" font-weight="500" fill="#1C1917" text-anchor="middle">Onboard</text>
+    <line x1="168" y1="142" x2="177" y2="142" stroke="#1C1917" stroke-width="1.5"/><path d="M185 142 L175 147 L175 137 Z" fill="#1C1917"/>
+    <rect x="189" y="108" width="124" height="68" rx="3" fill="#FFFFFF" stroke="#1C1917" stroke-width="1.5"/>
+    <text class="d-num" font-family="Newsreader, Georgia, serif" x="251" y="151" font-size="28" font-weight="500" fill="#1C1917" text-anchor="middle">Request</text>
+    <line x1="317" y1="142" x2="326" y2="142" stroke="#1C1917" stroke-width="1.5"/><path d="M334 142 L324 147 L324 137 Z" fill="#1C1917"/>
+    <rect x="338" y="108" width="124" height="68" rx="3" fill="#FFFFFF" stroke="#1C1917" stroke-width="1.5"/>
+    <text class="d-num" font-family="Newsreader, Georgia, serif" x="400" y="151" font-size="28" font-weight="500" fill="#1C1917" text-anchor="middle">Match</text>
+    <line x1="466" y1="142" x2="475" y2="142" stroke="#1C1917" stroke-width="1.5"/><path d="M483 142 L473 147 L473 137 Z" fill="#1C1917"/>
+    <rect x="487" y="108" width="124" height="68" rx="3" fill="#FFFFFF" stroke="#1C1917" stroke-width="1.5"/>
+    <text class="d-num" font-family="Newsreader, Georgia, serif" x="549" y="151" font-size="28" font-weight="500" fill="#1C1917" text-anchor="middle">Session</text>
+    <line x1="615" y1="142" x2="624" y2="142" stroke="#1C1917" stroke-width="1.5"/><path d="M632 142 L622 147 L622 137 Z" fill="#1C1917"/>
+    <rect x="636" y="108" width="124" height="68" rx="3" fill="#FFFFFF" stroke="#1C1917" stroke-width="1.5"/>
+    <text class="d-num" font-family="Newsreader, Georgia, serif" x="698" y="151" font-size="28" font-weight="500" fill="#1C1917" text-anchor="middle">Payout</text>
   </g>
   <g id="dg-chiwara-interpreter-app-automation">
-    <line x1="115" y1="236" x2="685" y2="236" stroke="#A16207" stroke-width="1.5"/>
-    <line x1="115" y1="176" x2="115" y2="230" stroke="#A16207" stroke-width="1" stroke-dasharray="3 4"/>
-    <circle cx="115" cy="236" r="6" fill="#A16207"/>
-    <line x1="305" y1="176" x2="305" y2="230" stroke="#A16207" stroke-width="1" stroke-dasharray="3 4"/>
-    <circle cx="305" cy="236" r="6" fill="#A16207"/>
-    <line x1="685" y1="176" x2="685" y2="230" stroke="#A16207" stroke-width="1" stroke-dasharray="3 4"/>
-    <circle cx="685" cy="236" r="6" fill="#A16207"/>
-    <text class="d-mono" font-family="'IBM Plex Mono', ui-monospace, monospace" x="40" y="278" font-size="20" letter-spacing="1.5" fill="#A16207">N8N AUTOMATION</text>
+    <line x1="251" y1="236" x2="698" y2="236" stroke="#A16207" stroke-width="1.5"/>
+    <line x1="251" y1="176" x2="251" y2="230" stroke="#A16207" stroke-width="1" stroke-dasharray="3 4"/>
+    <circle cx="251" cy="236" r="6" fill="#A16207"/>
+    <line x1="400" y1="176" x2="400" y2="230" stroke="#A16207" stroke-width="1" stroke-dasharray="3 4"/>
+    <circle cx="400" cy="236" r="6" fill="#A16207"/>
+    <line x1="698" y1="176" x2="698" y2="230" stroke="#A16207" stroke-width="1" stroke-dasharray="3 4"/>
+    <circle cx="698" cy="236" r="6" fill="#A16207"/>
+    <text class="d-mono" font-family="'IBM Plex Mono', ui-monospace, monospace" x="251" y="278" font-size="20" letter-spacing="1.5" fill="#A16207">N8N ASSIGNMENT ROUTING</text>
   </g>
   <g id="dg-chiwara-interpreter-app-backstage">
     <line x1="40" y1="318" x2="760" y2="318" stroke="#D6D3D1" stroke-width="1" stroke-dasharray="6 5"/>
     <text class="d-mono" font-family="'IBM Plex Mono', ui-monospace, monospace" x="40" y="356" font-size="20" letter-spacing="1.5" fill="#57534E">NO SCREEN</text>
-    <text class="d-label" font-family="Inter, system-ui, sans-serif" x="40" y="392" font-size="22" font-weight="400" fill="#1C1917">Confirmations, fallbacks, staff work</text>
+    <text class="d-label" font-family="Inter, system-ui, sans-serif" x="40" y="392" font-size="22" font-weight="400" fill="#1C1917">Credential checks, confirmations, fallbacks, staff work</text>
   </g>
 </svg><!--/DIAGRAM--></div>
-        <figcaption><span class="purpose">Design purpose: naming every step a request passes through, not just the screens a user sees.</span><span>Request → match → session → payout</span></figcaption>
+        <figcaption><span class="purpose">Design purpose: naming every step a request passes through, not just the screens a user sees.</span><span>Onboard → request → match → session → payout</span></figcaption>
       </figure>
     </div>
   </section>
@@ -108,6 +111,7 @@
         <li><a href="#problem">The problem</a></li>
         <li><a href="#research">The mapping</a></li>
         <li><a href="#decision">The build</a></li>
+        <li><a href="#testing">Testing with interpreters</a></li>
         <li><a href="#outcome">The outcome</a></li>
         <li><a href="#client">What a client gets</a></li>
       </ol>
@@ -119,12 +123,13 @@
         <span class="sec-num">01</span>
         <h2>The problem</h2>
         <p>Language access services usually fail at the handoffs, not at the interface. A requester needs an interpreter now; an interpreter needs to know the job is real and that they'll be paid; and whoever runs the service needs to see where a request is stuck. Chiwara had none of this mapped — only the idea of an app.</p>
+        <p>So I treated it as a behavior problem, not a feature list. For each person in the service, I asked three questions. Can they take the next step? Does the system make that step easy at the moment they need it? Do they have a reason to trust it? For interpreters, those questions start before the first job, at sign-up and credential checks, so that is where the service had to start too.</p>
       </section>
 
       <section class="case-section" id="research">
         <span class="sec-num">02</span>
         <h2>The mapping</h2>
-        <p>I mapped the full service from request to payout: how a request is placed, how it is matched to an available interpreter, what happens during the session, and how the interpreter is paid afterward. Every step was named, including the ones with no screen at all — confirmations, fallbacks, and the staff work behind them.</p>
+        <p>I mapped the full service from onboarding to payout: how an interpreter joins and has their credentials vetted, how a request is placed, how it is matched to an available interpreter, what happens during the session, and how the interpreter is paid afterward. Every step was named, including the ones with no screen at all — confirmations, fallbacks, and the staff work behind them.</p>
         <blockquote class="pull-quote">I mapped the service from request to payout, created the design system and blueprints, and built the interpreter app.</blockquote>
         <p>That blueprint became the design system: shared components, states, and rules that the app's screens had to express consistently, request after request.</p>
       </section>
@@ -132,23 +137,33 @@
       <section class="case-section" id="decision">
         <span class="sec-num">03</span>
         <h2>The build</h2>
-        <p>Because the service map was clear, I could build the interpreter app directly in Claude Code, with n8n handling the workflow automation between booking, matching, and payout — without a separate engineering handoff slowing down what the research had already settled.</p>
+        <p>Because the service map was clear, I could build the portal directly in Claude Code: interpreter onboarding, credential vetting, and job requests, with n8n automating assignment routing so each request reaches a vetted interpreter, and carrying the workflow through to payout. There was no separate engineering handoff to slow down what the research had already settled.</p>
         <p>I prototyped at the speed the map allowed, not the speed a traditional build would.</p>
         <!-- Photo slot: to add a screenshot of the interpreter's job queue and accept/decline flow,
              and/or a diagram of the n8n workflow connecting booking, matching, and payout, insert
              <figure class="case-figure"><img src="../assets/photos/chiwara-job-queue.jpg" alt="..." /><figcaption>...</figcaption></figure> -->
       </section>
 
-      <section class="case-section" id="outcome">
+      <section class="case-section" id="testing">
         <span class="sec-num">04</span>
+        <h2>Testing with interpreters</h2>
+        <p>I ran usability tests of the portal with interpreters and redesigned the flows wherever they got stuck. An interpreter who can't finish onboarding never takes a job, however good the matching behind it is.</p>
+        <!-- PLACEHOLDER: replace the bracketed span (and its "placeholder figure" note) with the real result, or delete the sentence before publishing. -->
+        <p>Task completion on the tested flows: <span class="tbc" title="Placeholder: replace with the real figure">[from about 60% to about 85%]</span><span class="visually-hidden"> (placeholder figure)</span>.</p>
+      </section>
+
+      <section class="case-section" id="outcome">
+        <span class="sec-num">05</span>
         <h2>The outcome</h2>
-        <p>Chiwara went from an idea to a working, bookable interpreter service — app, design system, and the automated workflow connecting them — in a single engagement.</p>
+        <p>Chiwara went from an idea to a working interpreter service — onboarding and vetting, booking, automated assignment, and payout, tested with the interpreters who use it — in a single engagement.</p>
+        <!-- PLACEHOLDER: replace the bracketed span (and its "placeholder figure" note) with the real result, or delete the sentence before publishing. -->
+        <p>Time from a request to a confirmed interpreter: <span class="tbc" title="Placeholder: replace with the real figure">[from about a day to a few hours]</span><span class="visually-hidden"> (placeholder figure)</span>.</p>
       </section>
 
       <section class="client-gets" id="client">
         <p class="eyebrow">What a client gets</p>
         <h2>The whole service designed and built, not just the app</h2>
-        <p>The service mapped from request to payout, a design system built from that map, and a working app with the automated workflow behind it. If your organization needs a service designed end to end — not just an app — this is the pattern I bring to it.</p>
+        <p>The service mapped from onboarding to payout, a design system built from that map, a working portal with automated routing behind it, and usability testing with the people who use it. If your organization needs a service designed end to end — not just an app — this is the pattern I bring to it.</p>
         <p><a href="../contact.html">If your service lives or dies at the handoffs, let's map them together <span class="arrow" aria-hidden="true">→</span></a></p>
       </section>
     </div>

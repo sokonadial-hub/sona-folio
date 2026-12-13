@@ -521,6 +521,9 @@ a:hover > .arrow, a:hover .arrow, button:hover .arrow { transform: translateX(4p
 }
 .case-figure figcaption .purpose { font-weight: 600; color: var(--ink-2); }
 
+/* Placeholder figures awaiting real data: visibly marked so they are never read as results */
+.tbc { background: var(--gold-tint); color: var(--gold-strong); font-weight: 600; padding: 0 4px; border-radius: 2px; text-decoration: underline dotted; text-underline-offset: 3px; cursor: help; }
+
 .case-layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); padding-top: var(--s-4); padding-bottom: var(--s-7); }
 .case-rail { position: sticky; top: calc(var(--nav-h) + 32px); align-self: start; }
 .case-rail .eyebrow { color: var(--muted); }
