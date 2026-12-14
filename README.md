@@ -5,10 +5,12 @@ Sona Diallo's portfolio and consulting site: a static HTML/CSS site with a littl
 ## Structure
 
 ```
-index.html        Home: hero (photo collage), clients, results, principles (designing for
-                  the common good), five audience paths, four practices, selected work
-                  (filterable), how I work, ways to work together, field notes, more work
-about.html        Why this work, career timeline, photos from the work, how-I-work diagram
+index.html        Home: hero (photo collage), clients, results, designing for the common good
+                  (four principles), five audience paths, four practices, selected work
+                  (filterable by path), how I work with communities, ways to work together,
+                  field notes
+about.html        Why this work, career timeline, where I stand in a system, photos from the
+                  work, how-I-work diagram
 notes.html        Field notes: three short essays, each tied to a case study
 contact.html      Project inquiry (opens the visitor's email app; nothing is stored)
 404.html          Not-found page
@@ -17,8 +19,7 @@ work/             Nine case studies, one template:
 css/site.css      Design system: tokens, components, pages, responsive, reduced motion
 js/site.js        Mobile menu, scroll reveals, work filter, case progress rail, inquiry form
 assets/fonts/     Self-hosted Newsreader, Inter, IBM Plex Mono (SIL Open Font License)
-assets/diagrams/  SVG source for the diagrams (inlined into the pages; hero.svg is no longer
-                  used on the homepage but is kept for reuse)
+assets/diagrams/  SVG source for the diagrams (inlined into the pages)
 assets/photos/    Photos and screenshots from the work (WebP)
 assets/           favicon.svg, og-image.png (link-preview image)
 ```

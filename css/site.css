@@ -810,3 +810,26 @@ a:hover > .arrow, a:hover .arrow, button:hover .arrow { transform: translateX(4p
 }
 .photo-pair > div { display: grid; gap: var(--s-3); }
 .who-label { margin-bottom: var(--s-2); }
+
+/* Filter bar: status and a reset that appears only while filtered */
+.filter-bar { display: flex; align-items: center; justify-content: space-between; gap: var(--s-2); flex-wrap: wrap; min-height: 44px; margin-bottom: var(--s-4); }
+.filter-bar .filter-status { margin: 0; font-size: var(--fs-sm); color: var(--ink-2); }
+.filter-reset { min-height: 44px; padding: 0 16px; font: 500 0.875rem/1 var(--font-body); border-radius: 999px; border: 1px solid var(--rule-strong); background: var(--card); color: var(--ink); cursor: pointer; }
+.filter-reset:hover { border-color: var(--ink); }
+.filter-reset[hidden] { display: none; }
+
+/* Stacked section header: heading, then note beneath (used for variety) */
+.section-head.section-head-stack { grid-template-columns: 1fr; gap: 12px; }
+.section-head-stack .section-note { justify-self: start; max-width: 60ch; }
+
+/* Phone: tighter section rhythm so the page reaches the work sooner */
+@media (max-width: 600px) {
+  .section { padding: 56px 0; }
+  .section-tight { padding: 40px 0; }
+  .section-head { margin-bottom: var(--s-4); }
+}
+@media (max-width: 600px) {
+  .case-thumb, .card-grid:not(.is-filtered) .case-card.is-featured .case-thumb { aspect-ratio: auto; min-height: 168px; padding: var(--s-4) var(--s-3) var(--s-3); justify-content: flex-start; }
+  .case-thumb .thumb-tag { position: static; margin-bottom: var(--s-2); }
+  .case-thumb .thumb-num { margin-top: auto; }
+}

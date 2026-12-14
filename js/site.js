@@ -42,21 +42,20 @@
     revealEls.forEach(function (el) { el.classList.add("is-in"); });
   }
 
-  /* Work grid filter (chips + homepage path cards) */
+  /* Work grid filter (homepage path cards, with a reset control) */
   var grid = document.getElementById("work-grid");
   if (grid) {
-    var chips = document.querySelectorAll(".chip[data-filter]");
     var pathCards = document.querySelectorAll(".path-card[data-filter]");
+    var reset = document.getElementById("filter-reset");
     var cards = grid.querySelectorAll(".case-card");
     var status = document.getElementById("filter-status");
 
     var applyFilter = function (value) {
       var label = "";
-      chips.forEach(function (chip) {
-        var on = chip.getAttribute("data-filter") === value;
-        chip.classList.toggle("active", on);
-        chip.setAttribute("aria-pressed", on ? "true" : "false");
-        if (on) label = chip.textContent;
+      pathCards.forEach(function (card) {
+        if (card.getAttribute("data-filter") === value) {
+          label = card.querySelector("h3").textContent;
+        }
       });
       var shown = 0;
       cards.forEach(function (card) {
@@ -69,6 +68,7 @@
         }
       });
       grid.classList.toggle("is-filtered", value !== "all");
+      if (reset) reset.hidden = value === "all";
       if (status) {
         status.textContent = value === "all"
           ? ""
@@ -76,16 +76,16 @@
       }
     };
 
-    chips.forEach(function (chip) {
-      chip.addEventListener("click", function () {
-        applyFilter(chip.getAttribute("data-filter"));
-      });
-    });
     pathCards.forEach(function (card) {
       card.addEventListener("click", function () {
         applyFilter(card.getAttribute("data-filter"));
       });
     });
+    if (reset) {
+      reset.addEventListener("click", function () {
+        applyFilter("all");
+      });
+    }
   }
 
   /* Case study rail: active section + reading progress */
