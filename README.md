@@ -47,9 +47,9 @@ Then open `http://localhost:8000`.
 
 ## Before publishing
 
-Placeholder figures are marked with the `.tbc` class (gold highlight, square brackets) and an HTML comment. Replace each with the real result, or delete the sentence:
+The two Chiwara figures are labeled as estimates on the page: task completion on tested flows (about 85%) and time from a request to a confirmed interpreter (a few hours). Confirm them with real results, or change the wording to match what was measured, before publishing:
 
-- `work/chiwara-interpreter-app.html`, Testing with interpreters: task completion **[from about 60% to about 85%]**
-- `work/chiwara-interpreter-app.html`, The outcome: time from a request to a confirmed interpreter **[from about a day to a few hours]**
+- `work/chiwara-interpreter-app.html`, Testing with interpreters: task completion
+- `work/chiwara-interpreter-app.html`, The outcome: time from a request to a confirmed interpreter
 
-Find them with `grep -rn 'class="tbc"' .`
+Check that no placeholder is left with `grep -rn 'class="tbc"' .`, which should return nothing.
