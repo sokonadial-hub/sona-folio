@@ -756,6 +756,7 @@ a:hover > .arrow, a:hover .arrow, button:hover .arrow { transform: translateX(4p
 
 /* Principles: designing for the common good */
 .principle-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-4); counter-reset: principle; }
+.principle-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .principle { border-top: 2px solid var(--ink); padding-top: var(--s-3); }
 .principle h3 { font-size: var(--fs-h3); margin-bottom: 10px; }
 .principle p { font-size: var(--fs-sm); color: var(--ink-2); }
@@ -768,7 +769,7 @@ a:hover > .arrow, a:hover .arrow, button:hover .arrow { transform: translateX(4p
 .who-list li { padding: 8px 14px; border: 1px solid var(--rule-strong); border-radius: 999px; font-size: var(--fs-sm); color: var(--ink-2); background: var(--card); }
 
 /* Field notes */
-.note-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-4); }
+.note-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-4); }
 .note-card { display: flex; flex-direction: column; gap: 10px; padding: var(--s-4); background: var(--card); border: 1px solid var(--rule); border-radius: var(--radius-lg); text-decoration: none; color: inherit; transition: border-color var(--t-fast) var(--ease), transform var(--t-fast) var(--ease); }
 .note-card:hover { border-color: var(--ink); transform: translateY(-3px); }
 .note-card h3 { font-size: var(--fs-h3); margin: 0; }
@@ -784,6 +785,7 @@ a:hover > .arrow, a:hover .arrow, button:hover .arrow { transform: translateX(4p
 
 @media (max-width: 1080px) {
   .principle-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .principle-grid-3 { grid-template-columns: 1fr; max-width: 62ch; }
 }
 @media (max-width: 860px) {
   .note-grid { grid-template-columns: 1fr; }
