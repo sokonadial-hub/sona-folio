@@ -1,39 +1,36 @@
 # sona-folio
 
-Sona Diallo's portfolio and consulting site — a static HTML/CSS build, no framework or build step required.
-
-## What this is
-
-Built from the newer portfolio (sokonadesign.figma.site) as the base — its light editorial layout, stats, and "how I work" structure — with two additions:
-
-1. **Three case studies restored to full depth**: Bathily Business Group, The Rally Cat, and ROOTS Week 2020 existed on the older portfolio (film-poster-71384378.figma.site) as full narrative chapters with artifact photos, but were reduced to one-line entries on the newer site. They're rebuilt here as full case study pages, matching the depth of the other six.
-2. **A new practice page**: `language-service-design.html`, a language service design offer for African languages, built on the Chiwara interpreter app case study as its proof point.
-
-**Ocho Supper Club** is intentionally excluded, per instruction. **"Appleseed Impact"** was also named for exclusion, but does not appear under that name on either source site — nothing was found to exclude.
+Sona Diallo's portfolio and consulting site: a static HTML/CSS site with a little vanilla JavaScript. No framework, no build step, no tracking.
 
 ## Structure
 
 ```
-index.html                      Home: hero, stats, practices, work grid, how-I-work, language teaser, more work, contact
-about.html                      Bio and career timeline
-contact.html                    Contact page
-language-service-design.html    African language service design offer
-work/
-  cradle-cincinnati.html
-  npbea-equity-toolkit.html
-  chiwara-interpreter-app.html
-  mke-boss.html
-  aamc-strengthening-pathways.html
-  fd-grill.html
-  bathily-business-group.html   (restored to full case study depth)
-  the-rally-cat.html            (restored to full case study depth)
-  roots-week-2020.html          (restored to full case study depth)
-css/site.css                    Shared design system
+index.html        Home: hero (photo collage), clients, results, designing for the common good
+                  (four principles), five audience paths, four practices, selected work
+                  (filterable by path), how I work with communities, ways to work together,
+                  field notes
+about.html        Why this work, career timeline, where I stand in a system, photos from the
+                  work, how-I-work diagram
+notes.html        Field notes: three short essays, each tied to a case study
+contact.html      Project inquiry (opens the visitor's email app; nothing is stored)
+404.html          Not-found page
+work/             Nine case studies, one template:
+                  at-a-glance summary, diagram, section rail, "what a client gets", next case
+css/site.css      Design system: tokens, components, pages, responsive, reduced motion
+js/site.js        Mobile menu, scroll reveals, work filter, case progress rail, inquiry form
+assets/fonts/     Self-hosted Newsreader, Inter, IBM Plex Mono (SIL Open Font License)
+assets/diagrams/  SVG source for the diagrams (inlined into the pages)
+assets/photos/    Photos and screenshots from the work (WebP)
+assets/           favicon.svg, og-image.png (link-preview image)
 ```
 
-## Artifact treatment
+## Adding photos
 
-Every case study carries a captioned figure block — a merge of the old site's framed-photo-with-caption pattern and the new site's problem-first narrative. Figures are placeholder blocks labeled with what real artifact should go there (a research wall photo, a service blueprint, a screenshot); swap in actual images before publishing.
+Photos from the earlier Figma sites and recent uploads are in `assets/photos/` and placed on the homepage, About page, and seven case studies. Remaining slots are marked with HTML comments (search for `Photo slot` and `To add`), including the headshot on the homepage and the portrait on the About page. Stock photos from the old site were not carried over.
+
+## Diagrams
+
+Each case study's diagram is drawn from that case's own facts. The SVG source lives in `assets/diagrams/`; the pages contain an inlined copy between `<!--DIAGRAM:name-->` and `<!--/DIAGRAM-->` so the site fonts apply. If you edit an SVG, update the inlined copy too.
 
 ## Running locally
 
@@ -42,3 +39,17 @@ python3 -m http.server 8000
 ```
 
 Then open `http://localhost:8000`.
+
+## Notes
+
+- Ocho Supper Club is intentionally excluded. "Appleseed Impact" was also named for exclusion but does not appear on either source site.
+- The language service design offer has been removed; Chiwara remains as a product and service design case study.
+
+## Before publishing
+
+The two Chiwara figures are labeled as estimates on the page: task completion on tested flows (about 85%) and time from a request to a confirmed interpreter (a few hours). Confirm them with real results, or change the wording to match what was measured, before publishing:
+
+- `work/chiwara-interpreter-app.html`, Testing with interpreters: task completion
+- `work/chiwara-interpreter-app.html`, The outcome: time from a request to a confirmed interpreter
+
+Check that no placeholder is left with `grep -rn 'class="tbc"' .`, which should return nothing.
